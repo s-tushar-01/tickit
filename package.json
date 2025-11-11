@@ -1,0 +1,11 @@
+{
+    "name": "todoapp",
+    "version": "1.0.0",
+    "private": true,
+    "scripts": {
+      "start": "concurrently \"npm run server --prefix CSbackend\" \"npm run dev --prefix CSfrontend\""
+    },
+    "devDependencies": {
+      "concurrently": "^9.0.0"
+    }
+  }
